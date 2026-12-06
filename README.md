@@ -1,16 +1,24 @@
 # Easypad-V2
-A compact macropad featuring RGB lighting with SK6812 MINI-E Neopixel LEDs, a rotary encoder, a SSD1306 OLED Display and 15 (low-profile) choc mechanical switches! Powered by KMK firmware!
+A compact macropad featuring RGB lighting with SK6812 MINI-E Neopixel LEDs, a rotary encoder, a SSD1306 OLED Display and 15 (low-profile) choc mechanical switches with VIA support! Powered by KMK or QMK firmware!
+
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/beefd5c7-2cb6-4c95-a6aa-8b72b01a99a4" />
 
 <img width="506" height="398" alt="image" src="https://github.com/user-attachments/assets/53b8de84-c9c4-4413-8e60-9ce029d5f399" />
 
 # Features:
-Per-key RGB lighting via SK6812 MINI-E RGB LEDs, page scrolling via the onboard EC11 rotary encoder, a 0.91" 128x32 SSD1306 OLED display to display current mode, and 15 tactile low profile Kalih Choc V1 switches for compactability.
+Per-key RGB lighting via SK6812 MINI-E RGB LEDs, volume/rgb/scrolling via the onboard EC11 rotary encoder, a 0.91" 128x32 SSD1306 OLED display to display current mode, and 15 linear low profile Kalih Choc V1 switches for compactability.
 
 # Why?
 I wanted to experiment with compact designs and Choc switches. I built this to help get the grasp of making keyboards/macropads with Kalih Choc switches since they have a different pin layout and are way more compact. I also wanted to make this because I really love designing hardware projects and PCBs in general every chance I get time.
 
 # Flashing Firmware:
-To flash the firmware to the macropad, first you will need to install CircuitPython onto the RPi Pico by first downloading the .uf2 file from the CircuitPython website and then dragging and dropping it to the USB Drive the Pico shows up as. Then, install KMK on it and then upload the code.py to the board. Instructions for installing KMK is on the KMK GitHub repo.
+### KMK:
+To flash the firmware to the macropad, first you will need to install CircuitPython onto the RPi Pico by first downloading the .uf2 file of _**CircuitPython 9**_ from the CircuitPython website and then dragging and dropping it to the USB Drive the Pico shows up as. Then, install KMK on it and then upload the code.py to the board. Instructions for installing KMK is on the KMK GitHub repo. 
+
+Note: It is **_VERY IMPORTANT_** that you use CircuitPython 9 or else the code will not work!
+
+### QMK:
+To flash the macropad with QMK firmware with VIA support, make sure that the Pico is in its bootloader mode, and then upload the .uf2 file from the QMK folder to the Pico! To use VIA, enable design mode, upload the via.json from the QMK/easypad_v2 folder, and then connect your macropad!
 
 # Schematic:
 <img width="3507" height="2480" alt="image" src="https://github.com/user-attachments/assets/78785fb7-df0b-4325-8c45-695056f81cee" />
